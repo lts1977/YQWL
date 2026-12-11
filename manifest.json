@@ -1,0 +1,23 @@
+{
+  "domain": "yingqu",
+  "name": "盈趣物联",
+  "codeowners": [
+    "@local"
+  ],
+  "config_flow": true,
+  "icons": {
+    "brand": "icons/brand.png",
+    "icon": "icons/icon@2x.png",
+    "dark_icon": "icons/dark_icon@2x.png"
+  },
+  "dependencies": [],
+  "documentation": "https://github.com/intretech/ha-yingqu",
+  "integration_type": "hub",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/intretech/ha-yingqu/issues",
+  "quality_scale": "silver",
+  "requirements": [
+    "cryptography>=41.0.0"
+  ],
+  "version": "3.0.0-p17"
+}

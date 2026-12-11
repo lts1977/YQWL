@@ -1,0 +1,60 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "盈趣物联",
+        "description": "首次配置需要联网登录以同步设备元数据；登录后日常控制走局域网。",
+        "data": {"method": "登录方式"}
+      },
+      "password": {
+        "title": "账号密码登录",
+        "data": {"cellphone": "手机号", "password": "密码"}
+      },
+      "sms": {
+        "title": "短信登录",
+        "data": {"cellphone": "手机号"}
+      },
+      "sms_code": {
+        "title": "输入验证码",
+        "description": "验证码已发送至 {phone}",
+        "data": {"sms_code": "验证码"}
+      },
+      "token": {
+        "title": "免密令牌登录",
+        "data": {"cellphone": "手机号", "user_login_token": "免密令牌"}
+      },
+      "home": {"title": "选择家庭"},
+      "gateway": {
+        "title": "局域网网关",
+        "description": "发现 {found} 台网关：{list}。可手工指定 host:port。",
+        "data": {"lan_host": "手工网关地址", "lan_port": "端口"}
+      },
+      "grid": {
+        "title": "设备归属映射",
+        "description": "双端设备 {both} 个 · 仅LAN {lan_only} 个 · 仅云端 {cloud_only} 个",
+        "data": {"modules": "要同步的设备"}
+      },
+      "select": {
+        "title": "选择要同步的设备与场景",
+        "description": "发现 {devices} 个设备、{scenes} 个场景",
+        "data": {"modules": "设备", "scenes": "场景"}
+      },
+      "reauth_confirm": {
+        "title": "重新认证",
+        "description": "云端凭据已过期，请重新登录。局域网控制不受影响。",
+        "data": {"cellphone": "手机号", "password": "密码"}
+      }
+    },
+    "error": {
+      "invalid_auth": "账号或密码错误",
+      "invalid_code": "验证码错误",
+      "cannot_connect": "无法连接云端，请检查网络",
+      "sms_failed": "验证码发送失败",
+      "no_homes": "未找到家庭",
+      "unknown": "未知错误"
+    },
+    "abort": {
+      "reauth_successful": "重新认证成功"
+    }
+  }
+}
