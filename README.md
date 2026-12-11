@@ -6,4 +6,4 @@
 连接层 api.py（云端 REST + HMAC 签名 + token 自愈）、lan_transport.py（TCP 5015 + RSA/AES 握手 + report 长连接）、mqtt.py（下行状态 + 回退上行）、discovery.py
 协调层 engine.py（DualEngine 路由）、state_bridge.py（LAN/MQTT 双源状态合并、时间戳取新防竞态）、scene_map.py、storage.py、grid_map.py
 10 个实体平台：switch / light / climate / cover / media_player / sensor / binary_sensor / select / scene / event。人体感应做了 event（逐条活动）+ binary_sensor（二态）+ sensor（有人/无人文本）三套，配 60s 保持窗口。
-代码整体注释详尽、协议逆向扎实、编译无误，工程质量在本地集成里算上乘。以下是我发现的问题，按轻重排序。
+
